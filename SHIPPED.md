@@ -32,3 +32,10 @@ The Q4 2026 Arctic pack is online on both properties. X post remains HELD (`X-PO
 
 - X post: held pending approval.
 - Per-locale full translations of the roster notes on UM: notes stay in English (source-derived), stated on the ATL page in each locale.
+
+## 2026-12-12 additive quality pass (organic search)
+
+- ATL `/arctic-capital` (5 locales): added **China P&I Club** (Hongkou, Shanghai; VERIFIED 80, Shanghai gov + MOT + MOFCOM sources), **Xu Lirong** as chairman (VERIFIED 75, single official source), the **Seaspan RMB P&I premium** event (LIKELY 60, SIMIC) and the **seven-agency shipping-insurance guidance** (VERIFIED 90, MOFCOM + Jiemian).
+- ATL page upgrades: per-entity **UM radar cross-links** (21 roster entries now render a link to `unicornsmap.com/radar/<slug>`), a 3-question **FAQ in all 5 locales** with `FAQPage` JSON-LD, `sameAs` in the Article mentions, and a per-locale meta description that names the players instead of a truncated intro.
+- Verified live after restart: `/arctic-capital`, `/ru/`, `/zh/`, `/ko/`, `/ja/` all HTTP 200, China P&I Club rendered in each, FAQ JSON-LD present.
+- UM side unchanged in this pass: the 21 Arctic nodes are already live (worker `882df9ac-...`) and the UM worker cannot be redeployed from this environment (no Cloudflare credentials present).

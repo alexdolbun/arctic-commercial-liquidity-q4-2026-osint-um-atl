@@ -3,7 +3,7 @@
     "pack": "Arctic commercial players + liquidity events, Q4 2026 / Q1 2027",
     "author": "Aleksei Dolgikh (@alexdolbun)",
     "generated": "2026-12-11",
-    "status": "DRAFT ONLY - not published, not deployed, X post HELD",
+    "status": "PUBLISHED 2026-12-11 at ArcticTradeLanes.com/arctic-capital (en/ru/zh/ko/ja); X post HELD",
     "properties": ["UnicornsMap.com $UM-Radar", "ArcticTradeLanes.com $ATL"],
     "confidence_scale": "90-100 multi-source/official; 70-89 two sources; 40-69 single source; 0-39 speculative",
     "labels": ["VERIFIED", "LIKELY", "SPECULATIVE", "UNVERIFIED"],
@@ -18,6 +18,7 @@
   "people": [
     {
       "slug": "li-xiaobin", "name": "Li Xiaobin", "native": {},
+      "um": "li-xiaobin",
       "role": "Chief Operating Officer", "org": "Sea Legend Line", "country": "China",
       "label": "VERIFIED", "confidence": 65,
       "sources": ["https://www.aljazeera.com/news/2026/8/18/can-chinas-new-arctic-sea-route-to-europe-replace-middle-east-chokepoints"],
@@ -25,6 +26,7 @@
     },
     {
       "slug": "fang-yi", "name": "Fang Yi", "native": {},
+      "um": "fang-yi",
       "role": "Chief Executive Officer", "org": "Sea Legend Line", "country": "China",
       "label": "VERIFIED", "confidence": 65,
       "sources": ["https://www.chinadaily.com.cn/a/202608/16/WS6a81cdf2a31073853ec538db.html"],
@@ -32,6 +34,7 @@
     },
     {
       "slug": "ke-jin", "name": "Ke Jin", "native": {"zh": "克锦"},
+      "um": "ke-jin",
       "role": "Company representative (title unverified)", "org": "NewNew Shipping Line", "country": "China",
       "label": "LIKELY", "confidence": 50,
       "sources": ["http://www.csoa.cn/doc/26180.jsp", "https://www.5688.cn/news/detail-39941.html"],
@@ -39,6 +42,7 @@
     },
     {
       "slug": "kim-hyun-kyum", "name": "Kim Hyun-kyum", "native": {},
+      "um": "kim-hyun-kyum",
       "role": "Chairman", "org": "PanStar Group", "country": "South Korea",
       "label": "LIKELY", "confidence": 55,
       "sources": ["https://www.youtube.com/watch?v=XN-xBiMLDQw"],
@@ -46,6 +50,7 @@
     },
     {
       "slug": "leonid-mikhelson", "name": "Leonid Mikhelson", "native": {"ru": "Леонид Михельсон"},
+      "um": "leonid-mikhelson",
       "role": "Chairman of the Management Board", "org": "Novatek", "country": "Russia",
       "label": "VERIFIED", "confidence": 95,
       "sources": ["https://www.novatek.ru", "https://nationalinterest.org/blog/energy-world/russian-lng-six-months-on-what-has-changed-and-what-europes-ban-will-cost"],
@@ -53,6 +58,7 @@
     },
     {
       "slug": "alexei-likhachev", "name": "Alexei Likhachev", "native": {"ru": "Алексей Лихачёв"},
+      "um": "alexei-likhachev",
       "role": "Director General (CEO)", "org": "Rosatom", "country": "Russia",
       "label": "VERIFIED", "confidence": 95,
       "sources": ["https://www.marinelink.com/news/seven-chinese-vessels-permitted-sail-541901"],
@@ -60,6 +66,7 @@
     },
     {
       "slug": "hwang-jong-woo", "name": "Hwang Jong-woo", "native": {},
+      "um": "hwang-jong-woo",
       "role": "Minister of Oceans and Fisheries", "org": "Ministry of Oceans and Fisheries (Rep. of Korea)", "country": "South Korea",
       "label": "VERIFIED", "confidence": 85,
       "sources": ["https://en.portnews.ru/news/400716", "https://m.ajupress.com/view/20261208134158537"],
@@ -67,15 +74,24 @@
     },
     {
       "slug": "ahn-byung-gil", "name": "Ahn Byung-gil", "native": {},
+      "um": "ahn-byung-gil",
       "role": "President", "org": "Korea Ocean Business Corporation (KOBC)", "country": "South Korea",
       "label": "UNVERIFIED", "confidence": 25,
       "sources": [],
       "notes": "No public source located in this pass. Native-name characters unconfirmed. HOLD until kobc.or.kr or a Korean filing confirms."
+    },
+    {
+      "slug": "xu-lirong", "name": "Xu Lirong", "native": {"zh": "许立荣"},
+      "role": "Chairman", "org": "China P&I Club", "country": "China",
+      "label": "VERIFIED", "confidence": 75,
+      "sources": ["https://www.shanghai.gov.cn/nw15343/20261022/d38e1fd0a6914e16bfbafe75ae33102c.html"],
+      "notes": "Chairman title per the Shanghai municipal government's North Bund shipping-cluster article (Oct 2026). Any earlier COSCO Shipping role is not asserted here."
     }
   ],
   "orgs": [
     {
       "slug": "sea-legend-line", "name": "Sea Legend Line", "type": "shipping operator",
+      "um": "sea-legend-line",
       "country": "China / Singapore", "hq_city": "Ningbo-Zhoushan (operations China)",
       "languages": ["zh", "en"], "currencies": ["CNY", "USD"],
       "label": "VERIFIED", "confidence": 90,
@@ -84,6 +100,7 @@
     },
     {
       "slug": "newnew-shipping-line", "name": "NewNew Shipping Line", "legal_name": "Hainan Yangpu Newnew Shipping Co Ltd / 海南洋浦硕佳国际航运有限公司",
+      "um": "newnew-shipping-line",
       "type": "shipping operator", "country": "China", "hq_city": "Yangpu, Hainan",
       "languages": ["zh", "ru"], "currencies": ["CNY", "RUB"],
       "label": "VERIFIED", "confidence": 85,
@@ -92,6 +109,7 @@
     },
     {
       "slug": "panstar-group", "name": "PanStar Group", "legal_name": "PanStar Group (Korean legal name unverified)",
+      "um": "panstar-group",
       "type": "shipping operator", "country": "South Korea", "hq_city": "Busan / Seoul",
       "languages": ["ko", "en"], "currencies": ["KRW", "USD"],
       "label": "VERIFIED", "confidence": 85,
@@ -100,6 +118,7 @@
     },
     {
       "slug": "novatek", "name": "Novatek", "legal_name": "PAO NOVATEK / ПАО «НОВАТЭК»",
+      "um": "novatek",
       "type": "energy OpCo", "country": "Russia", "hq_city": "Moscow",
       "languages": ["ru", "zh"], "currencies": ["RUB", "CNY", "EUR"],
       "label": "VERIFIED", "confidence": 95,
@@ -108,6 +127,7 @@
     },
     {
       "slug": "rosneft", "name": "Rosneft", "legal_name": "PAO Rosneft / ПАО «Роснефть»",
+      "um": "rosneft",
       "type": "energy OpCo", "country": "Russia", "hq_city": "Moscow",
       "languages": ["ru", "zh"], "currencies": ["RUB", "CNY"],
       "label": "VERIFIED", "confidence": 95,
@@ -116,6 +136,7 @@
     },
     {
       "slug": "rosatom", "name": "Rosatom", "legal_name": "State Atomic Energy Corporation Rosatom / Госкорпорация «Росатом»",
+      "um": "rosatom",
       "type": "state infrastructure operator", "country": "Russia", "hq_city": "Moscow",
       "languages": ["ru", "en"], "currencies": ["RUB"],
       "label": "VERIFIED", "confidence": 95,
@@ -124,6 +145,7 @@
     },
     {
       "slug": "atomflot", "name": "Atomflot", "legal_name": "FSUE Atomflot / ФГУП «Атомфлот»",
+      "um": "atomflot",
       "type": "icebreaker operator", "country": "Russia", "hq_city": "Murmansk",
       "languages": ["ru", "en"], "currencies": ["RUB"],
       "label": "VERIFIED", "confidence": 95,
@@ -132,6 +154,7 @@
     },
     {
       "slug": "korea-ocean-business-corporation", "name": "Korea Ocean Business Corporation", "legal_name": "한국해양진흥공사 (KOBC)",
+      "um": "korea-ocean-business-corporation",
       "type": "policy financier", "country": "South Korea", "hq_city": "Busan",
       "languages": ["ko", "en"], "currencies": ["KRW", "USD"],
       "label": "VERIFIED", "confidence": 90,
@@ -140,6 +163,7 @@
     },
     {
       "slug": "kamco", "name": "Korea Asset Management Corporation", "legal_name": "한국자산관리공사 (KAMCO)",
+      "um": "kamco",
       "type": "public asset manager", "country": "South Korea", "hq_city": "Busan",
       "languages": ["ko", "en"], "currencies": ["KRW"],
       "label": "VERIFIED", "confidence": 80,
@@ -148,6 +172,7 @@
     },
     {
       "slug": "vtb", "name": "VTB", "legal_name": "PAO VTB / ПАО «ВТБ»",
+      "um": "vtb",
       "type": "bank", "country": "Russia", "hq_city": "Moscow / Saint Petersburg",
       "languages": ["ru", "en"], "currencies": ["RUB"],
       "label": "UNVERIFIED", "confidence": 25,
@@ -156,6 +181,7 @@
     },
     {
       "slug": "sber", "name": "Sber", "legal_name": "PAO Sberbank / ПАО «Сбербанк»",
+      "um": "sber",
       "type": "bank", "country": "Russia", "hq_city": "Moscow",
       "languages": ["ru", "en"], "currencies": ["RUB"],
       "label": "LIKELY", "confidence": 45,
@@ -164,6 +190,7 @@
     },
     {
       "slug": "gazprombank", "name": "Gazprombank", "legal_name": "«Газпромбанк» (АО)",
+      "um": "gazprombank",
       "type": "bank", "country": "Russia", "hq_city": "Moscow",
       "languages": ["ru", "en"], "currencies": ["RUB"],
       "label": "UNVERIFIED", "confidence": 30,
@@ -172,11 +199,20 @@
     },
     {
       "slug": "sibirskiy-okean", "name": "Северный морской путь (@sibirskiyokean)",
+      "um": "sibirskiy-okean",
       "type": "public monitor (Telegram)", "country": "Russia",
       "languages": ["ru"], "currencies": [],
       "label": "VERIFIED", "confidence": 90,
       "sources": ["https://t.me/sibirskiyokean"],
       "notes": "8,321 subscribers on 2026-12-11; ice overviews and NSR explainers. Not an institution - list as a source/monitor, not as a person or company."
+    },
+    {
+      "slug": "china-p-i-club", "name": "China P&I Club (中国船东互保协会)",
+      "type": "shipowners' mutual P&I insurer", "country": "China", "hq_city": "Hongkou, Shanghai (North Bund shipping cluster)",
+      "languages": ["zh", "en"], "currencies": ["CNY", "USD"],
+      "label": "VERIFIED", "confidence": 80,
+      "sources": ["https://www.shanghai.gov.cn/nw15343/20261022/d38e1fd0a6914e16bfbafe75ae33102c.html", "https://www.mot.gov.cn/xinwen/jiaotongyaowen/202610/t20261021_4226349.html", "https://www.mofcom.gov.cn/zwgk/zcfb/art/2026/art_f05c91916ac14a50ae6b8f626c2b126c.html"],
+      "notes": "Mutual P&I insurer in Shanghai's North Bund shipping cluster; over 104 million GT insured (North Bund Forum, Oct 2026). The seven-agency guidance (17 Sep 2026) supports raising its retained-risk limit and operating the Hong Kong Shipowners Mutual. Arctic-specific cover terms and premiums are not public."
     }
   ],
   "liquidity_events": [
@@ -242,6 +278,20 @@
       "figures": {},
       "sources": ["https://www.linkedin.com/posts/benseligman46_icebreaker-icebreaker-atomflot-activity-7535761986488258560-R2xq", "https://mlq.ai/news/russia-floats-out-leningrad-its-sixth-project-22220-nuclear-icebreaker"],
       "notes": "Fifth 22220 vessel; Leningrad (sixth) floated out 5 Dec 2026, delivery Dec 2028."
+    },
+    {
+      "slug": "seaspan-rmb-pi-premium-2026", "name": "Seaspan pays P&I premium in RMB to China P&I Club",
+      "date": "2026-09", "label": "LIKELY", "confidence": 60,
+      "figures": {},
+      "sources": ["http://m.simic.net.cn/news-show.php?id=276502"],
+      "notes": "First overseas shipowner to pay P&I premiums in RMB (two 14,000 TEU newbuilds). RMB settlement covers premiums only, not claims, guarantees or reinsurance. Exact date not published."
+    },
+    {
+      "slug": "china-seven-agency-shipping-insurance-2026", "name": "Seven-agency guidance on shipping insurance",
+      "date": "2026-09-17", "label": "VERIFIED", "confidence": 90,
+      "figures": {},
+      "sources": ["https://www.mofcom.gov.cn/zfxxgk/gkml/art/2026/art_d5548beebccd44be95c67441303ccb59.html", "https://www.jiemian.com/article/15303814.html"],
+      "notes": "Financial regulators, transport, NDRC, finance, commerce, PBOC and SASAC: expand supply, raise large-risk capacity, optimise cover for ice-zone navigation; supports China P&I retaining more risk and operating a Hong Kong mutual."
     }
   ],
   "ports": [
