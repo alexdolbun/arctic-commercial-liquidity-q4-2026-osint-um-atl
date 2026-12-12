@@ -21,21 +21,16 @@ The Q4 2026 Arctic pack is online on both properties. X post remains HELD (`X-PO
 - Every node carries its sources, a confidence label and native names only where sourced. Coordinates only for documented HQ cities.
 - Verified after deploy: homepage 200 (people 1,216 -> 1,224), event page 200 with title, localized pages 200 (`/zh/person/li-xiaobin`, `/ru/company/novatek`).
 
-## Later pass 2026-12-11 - commercial quality and discovery
+## 2026-12-12 quality pass (live, organic search)
 
-- ATL `/arctic-capital`: added China P&I Club (shipowners' mutual P&I insurer, Hongkou/Shanghai), Xu Lirong (chairman), the Seaspan RMB-premium event and the seven-agency shipping-insurance guidance (17 Sep 2026). Roster is now 9 people / 14 orgs / 11 events / 4 ports.
-- ATL page code: every roster entry with a UM slug links to its UnicornsMap node (21 links, plus JSON-LD `sameAs`), a 3-question FAQ with FAQPage JSON-LD in all 5 locales, per-locale meta descriptions and a year in the title.
-- Verified live: all 5 `/arctic-capital` editions return 200 with the new entries; `sitemap-arctic-capital.xml` stays in `/sitemap-index.xml`, which robots.txt lists.
-- UM: no change - the worker cannot be redeployed from this environment (no Cloudflare credentials on this machine); the existing Arctic nodes stay live.
+- ATL `/arctic-capital` (5 locales): added **China P&I Club** (Hongkou, Shanghai; VERIFIED 80, Shanghai gov + MOT + MOFCOM sources), **Xu Lirong** as chairman (VERIFIED 75, single official source), the **Seaspan RMB P&I premium** event (LIKELY 60, SIMIC) and the **seven-agency shipping-insurance guidance** (VERIFIED 90, MOFCOM + Jiemian). Roster now 9 people / 14 orgs / 11 events / 4 ports.
+- ATL page upgrades: **UM radar cross-links** on every roster entry that has a UM slug (21, plus `sameAs` in JSON-LD), a 3-question **FAQ in all 5 locales** with `FAQPage` JSON-LD, per-locale meta descriptions that name the players, and a year in the title.
+- QA: `/arctic-capital` and `/ru/`, `/zh/`, `/ko/`, `/ja/` all HTTP 200; China P&I Club rendered in each; JSON-LD parses (Article + FAQPage); sitemap, sitemap index, GeoJSON and home 200.
+- Discovery: IndexNow key served at `https://arctictradelanes.com/b8c0f3816d58413f8d9922ee23d360e6.txt`; the 5 arctic-capital URLs submitted 2026-12-12 to api.indexnow.org (200) and yandex.com/indexnow (200, success:true).
+- Git: site commit `554852df3` pushed to International-Arctic/Arctic-Trade-Lanes; pack repo `alexdolbun/arctic-commercial-liquidity-q4-2026-osint-um-atl` holds this pack.
+- Deploy: `update_user_service svc_UpoHDo9rDHs` (ATL). UM unchanged: the 21 Arctic nodes are already live (worker `882df9ac-...`) and the UM worker cannot be redeployed from this environment (no Cloudflare credentials present).
 
 ## Not shipped / next
 
-- X post: held pending approval.
+- X post: held pending approval (`X-POST-DRAFT.md`).
 - Per-locale full translations of the roster notes on UM: notes stay in English (source-derived), stated on the ATL page in each locale.
-
-## 2026-12-12 additive quality pass (organic search)
-
-- ATL `/arctic-capital` (5 locales): added **China P&I Club** (Hongkou, Shanghai; VERIFIED 80, Shanghai gov + MOT + MOFCOM sources), **Xu Lirong** as chairman (VERIFIED 75, single official source), the **Seaspan RMB P&I premium** event (LIKELY 60, SIMIC) and the **seven-agency shipping-insurance guidance** (VERIFIED 90, MOFCOM + Jiemian).
-- ATL page upgrades: per-entity **UM radar cross-links** (21 roster entries now render a link to `unicornsmap.com/radar/<slug>`), a 3-question **FAQ in all 5 locales** with `FAQPage` JSON-LD, `sameAs` in the Article mentions, and a per-locale meta description that names the players instead of a truncated intro.
-- Verified live after restart: `/arctic-capital`, `/ru/`, `/zh/`, `/ko/`, `/ja/` all HTTP 200, China P&I Club rendered in each, FAQ JSON-LD present.
-- UM side unchanged in this pass: the 21 Arctic nodes are already live (worker `882df9ac-...`) and the UM worker cannot be redeployed from this environment (no Cloudflare credentials present).
