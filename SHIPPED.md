@@ -34,3 +34,16 @@ The Q4 2026 Arctic pack is online on both properties. X post remains HELD (`X-PO
 
 - X post: held pending approval (`X-POST-DRAFT.md`).
 - Per-locale full translations of the roster notes on UM: notes stay in English (source-derived), stated on the ATL page in each locale.
+## 2026-12-12 quality pass (live, organic search)
+
+- ATL `/arctic-capital` (5 locales): added **China P&I Club** (Hongkou, Shanghai; VERIFIED 80, Shanghai gov + MOT + MOFCOM sources), **Xu Lirong** as chairman (VERIFIED 75, single official source), the **Seaspan RMB P&I premium** event (LIKELY 60, SIMIC) and the **seven-agency shipping-insurance guidance** (VERIFIED 90, MOFCOM + Jiemian). Roster is now 9 people / 14 orgs / 11 events / 4 ports.
+- ATL page upgrades: **UM radar cross-links** on 21 roster entries (plus `sameAs` in the Article mentions), a 3-question **FAQ in all 5 locales** with `FAQPage` JSON-LD, per-locale meta descriptions that name the players, and a year in the title.
+- QA after restart: all 5 editions HTTP 200; Article + FAQPage JSON-LD parse on every locale; no undefined strings; sitemap, sitemap index, GeoJSON and home 200.
+- IndexNow: ATL key served at `/b8c0f3816d58413f8d9922ee23d360e6.txt`; 5 arctic-capital URLs submitted to api.indexnow.org and yandex.com (accepted, 2xx).
+- Git: site commit `554852df3` pushed to International-Arctic/Arctic-Trade-Lanes; pack repo `alexdolbun/arctic-commercial-liquidity-q4-2026-osint-um-atl` updated.
+- UM side unchanged in this pass: the 21 Arctic nodes are already live (worker `882df9ac-...`); the UM worker cannot be redeployed from this environment (no Cloudflare credentials present).
+
+## Not shipped / next
+
+- X post: held pending approval (`X-POST-DRAFT.md`).
+- Per-locale full translations of the roster notes on UM: notes stay in English (source-derived), stated on the ATL page in each locale.
