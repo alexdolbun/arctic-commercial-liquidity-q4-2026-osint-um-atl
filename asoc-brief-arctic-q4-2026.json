@@ -1,0 +1,76 @@
+{
+  "campaign": "arctic-commercial-liquidity-q4-2026",
+  "n": 30,
+  "hashtags": ["ArcticTrade", "UMRadar", "NorthernSeaRoute"],
+  "products": [
+    {
+      "id": "um-radar",
+      "name": "UnicornsMap $UM-Radar",
+      "url": "https://unicornsmap.com",
+      "priceUsdc": 99,
+      "priceSku": "alpha-feed-monthly",
+      "priceLabel": "HNWI alpha feed, monthly"
+    },
+    {
+      "id": "atl",
+      "name": "ArcticTradeLanes $ATL",
+      "url": "https://arctictradelanes.com",
+      "priceUsdc": 149,
+      "priceSku": "featured-30d",
+      "priceLabel": "featured gathering, 30 days"
+    }
+  ],
+  "locales": ["en-US", "ru-RU", "zh-CN", "ko-KR", "no-NO", "ja-JP", "de-DE", "sv-SE", "fi-FI", "da-DK", "is-IS"],
+  "platforms": ["x", "linkedin", "telegram-channel", "yandex-direct", "github", "bluesky"],
+  "copyReview": {
+    "ko": "draft translation - native review required before publish",
+    "no": "draft translation - native review required before publish"
+  },
+  "copy": {
+    "en": {
+      "headlines": ["Arctic capital, mapped", "Q4 2026 Arctic desk", "Local currency first: RUB · KRW · CNY · EUR"],
+      "bodies": [
+        "NSR 2026: 175 transit voyages, 6.29 Mt transit cargo. Sea Legend ran 8 China-Europe sailings; PanStar Acro completed the first Korean container round trip; KOBC and KAMCO opened a KRW 50bn vessel fund.",
+        "Shipping operators, ports, financiers and the people behind them - with sources, confidence labels and no invented figures. Free map; alpha from {price}/mo."
+      ],
+      "long": "ArcticTradeLanes $ATL and UnicornsMap $UM-Radar map the Q4 2026 Arctic commercial desk: Sea Legend, NewNew Shipping, PanStar, Novatek, Rosneft, Rosatom/Atomflot, KOBC, VTB and the ports of Murmansk, Arkhangelsk, Sabetta and Pevek. Multilingual, multicurrency (RUB, KRW, CNY, EUR, NOK), x402-settled alpha from {price}/mo. Public-record sources only.",
+      "cta": "Open the Arctic map"
+    },
+    "ru": {
+      "headlines": ["Арктический капитал на карте", "Арктический стол Q4 2026", "Местная валюта сначала: RUB · KRW · CNY · EUR"],
+      "bodies": [
+        "Севморпуть 2026: 175 транзитных рейсов, 6,29 млн т транзита. Sea Legend - 8 рейсов Китай-Европа; PanStar Acro завершил первый корейский контейнерный кругорейс; KOBC и KAMCO открыли фонд KRW 50 млрд.",
+        "Судоходные компании, порты, финансисты и люди за ними - с источниками, оценкой достоверности и без выдуманных цифр. Карта бесплатно; альфа от {price}/мес."
+      ],
+      "long": "ArcticTradeLanes $ATL и UnicornsMap $UM-Radar описывают арктический коммерческий стол Q4 2026: Sea Legend, NewNew Shipping, PanStar, NOVATEK, Роснефть, Росатом/Атомфлот, KOBC, ВТБ и порты Мурманск, Архангельск, Сабетта, Певек. Мультиязычно, мультивалютно (RUB, KRW, CNY, EUR, NOK), альфа-фид по x402 от {price}/мес. Только публичные источники.",
+      "cta": "Открыть арктическую карту"
+    },
+    "zh": {
+      "headlines": ["北极资本，尽在图上", "2026 年第四季度北极情报台", "本币优先：RUB · KRW · CNY · EUR"],
+      "bodies": [
+        "2026 年北方海航道：175 次过境航行，629 万吨过境货量。Sea Legend 完成 8 个中欧航次；PanStar Acro 完成韩国首个集装箱往返航次；KOBC 与 KAMCO 设立 500 亿韩元船舶基金。",
+        "航运公司、港口、金融机构及其背后的人 - 附来源与可信度标注，不编造数字。地图免费；深度情报 {price}/月起。"
+      ],
+      "long": "ArcticTradeLanes $ATL 与 UnicornsMap $UM-Radar 共同绘制 2026 年第四季度北极商业版图：Sea Legend、新新海运、PanStar、诺瓦泰克、俄罗斯石油、俄罗斯原子能/原子舰队、KOBC、VTB，以及摩尔曼斯克、阿尔汉格尔斯克、萨贝塔、佩韦克等港口。多语言、多币种（RUB、KRW、CNY、EUR、NOK），x402 结算，深度情报 {price}/月起。仅使用公开记录来源。",
+      "cta": "打开北极地图"
+    },
+    "ko": {
+      "headlines": ["북극 자본, 지도 위에", "2026 4분기 북극 데스크", "현지 통화 우선: RUB · KRW · CNY · EUR"],
+      "bodies": [
+        "2026 북방항로: 통과 항해 175회, 통과 화물 629만 톤. Sea Legend 중국-유럽 8항차, PanStar Acro 한국 최초 컨테이너 왕복 항해 완료, KOBC·KAMCO 500억 원 선박 펀드 조성.",
+        "해운사, 항만, 금융기관과 그 뒤의 사람들 - 출처와 신뢰도 표기를 포함하고 수치는 임의로 만들지 않습니다. 지도는 무료, 심층 정보는 {price}/월부터."
+      ],
+      "long": "ArcticTradeLanes $ATL과 UnicornsMap $UM-Radar가 2026년 4분기 북극 상업 데스크를 정리합니다: Sea Legend, NewNew Shipping, PanStar, Novatek, Rosneft, Rosatom/Atomflot, KOBC, VTB와 무르만스크, 아르한겔스크, 사베타, 페벡 항만. 다국어·다통화(RUB, KRW, CNY, EUR, NOK), x402 결제, 심층 정보 {price}/월부터. 공개 기록 출처만 사용합니다.",
+      "cta": "북극 지도 열기"
+    },
+    "no": {
+      "headlines": ["Arktisk kapital, på kartet", "Arktisk desk Q4 2026", "Lokal valuta først: RUB · KRW · CNY · EUR"],
+      "bodies": [
+        "Nordøstpassasjen 2026: 175 transittseilaser, 6,29 Mt transittlast. Sea Legend: 8 seilaser Kina-Europa; PanStar Acro fullførte den første koreanske containerrundturen; KOBC og KAMCO opprettet et KRW 50 mrd. skipsfond.",
+        "Rederier, havner, finansaktører og menneskene bak - med kilder og usikkerhetsmerking, uten oppdiktede tall. Kartet er gratis; alfa fra {price}/mnd."
+      ],
+      "long": "ArcticTradeLanes $ATL og UnicornsMap $UM-Radar kartlegger den arktiske kommersielle desken for Q4 2026: Sea Legend, NewNew Shipping, PanStar, Novatek, Rosneft, Rosatom/Atomflot, KOBC, VTB og havnene Murmansk, Arkhangelsk, Sabetta og Pevek. Flerspråklig, flere valutaer (RUB, KRW, CNY, EUR, NOK), x402-oppgjør, alfa fra {price}/mnd. Kun offentlige kilder.",
+      "cta": "Åpne det arktiske kartet"
+    }
+  }
+}
